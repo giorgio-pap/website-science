@@ -27,6 +27,9 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Keep process notes out of the published site
+        run: rm -f PROCESS.md
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
